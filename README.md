@@ -35,6 +35,7 @@ pip install pytest-clab
 def lab(clab):
     return clab("topology.clab.yaml")
 
+
 @pytest.mark.parametrize("node_name", ["node1", "node2"])
 def test_mgmt_interface_status(lab, node_name):
     # GIVEN a lab node
