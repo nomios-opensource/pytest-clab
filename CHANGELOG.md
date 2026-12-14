@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.4](https://github.com/nomios-opensource/pytest-clab/compare/v0.1.3...v0.1.4) (2026-12-14)
+
+
+### Bug Fixes
+
+* update dependencies ([#7](https://github.com/nomios-opensource/pytest-clab/issues/7)) ([5a9713d](https://github.com/nomios-opensource/pytest-clab/commit/5a9713d8c440f8f0135d7204f670d6a0d1835511))
+
 ## [0.1.3](https://github.com/nomios-opensource/pytest-clab/compare/v0.1.2...v0.1.3) (2026-03-02)
 
 
